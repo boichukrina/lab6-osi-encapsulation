@@ -1,0 +1,1 @@
+192.168.50.50 lladdr 8e:1a:85:f9:1c:8f REACHABLE 

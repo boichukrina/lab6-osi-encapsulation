@@ -1,0 +1,6 @@
+    1      0.0.0.0 → 255.255.255.255 DHCP 342 DHCP Discover - Transaction ID 0xb22fcb5d
+    2 192.168.50.1 → 192.168.50.50 DHCP 342 DHCP Offer    - Transaction ID 0xb22fcb5d
+    3      0.0.0.0 → 255.255.255.255 DHCP 342 DHCP Request  - Transaction ID 0xb22fcb5d
+    4 192.168.50.1 → 192.168.50.50 DHCP 342 DHCP ACK      - Transaction ID 0xb22fcb5d
+    5 de:9f:98:69:82:f3 → Broadcast    ARP 42 Who has 192.168.50.50? Tell 192.168.50.1
+    6 8e:1a:85:f9:1c:8f → de:9f:98:69:82:f3 ARP 42 192.168.50.50 is at 8e:1a:85:f9:1c:8f

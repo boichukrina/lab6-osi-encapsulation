@@ -1,0 +1,30 @@
+* Host example.com:80 was resolved.
+* IPv6: 2606:4700:10::ac42:93f3, 2606:4700:10::6814:179a
+* IPv4: 104.20.23.154, 172.66.147.243
+*   Trying 104.20.23.154:80...
+*   Trying [2606:4700:10::ac42:93f3]:80...
+* Immediate connect fail for 2606:4700:10::ac42:93f3: Network is unreachable
+*   Trying [2606:4700:10::6814:179a]:80...
+* Immediate connect fail for 2606:4700:10::6814:179a: Network is unreachable
+* Connected to example.com (104.20.23.154) port 80
+> GET / HTTP/1.1
+> Host: example.com
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Date: Sat, 05 Dec 2026 10:24:22 GMT
+< Content-Type: text/html; charset=utf-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Server: cloudflare
+< Last-Modified: Fri, 04 Dec 2026 18:02:55 GMT
+< Allow: GET, HEAD
+< Accept-Ranges: bytes
+< Age: 5
+< cf-cache-status: HIT
+< CF-RAY: a652573bf856bf79-WAW
+< alt-svc: h3=":443"; ma=86400
+< 
+{ [577 bytes data]
+* Connection #0 to host example.com left intact

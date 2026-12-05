@@ -1,0 +1,9 @@
+== Negative tests from PC2
+HTTP /missing.html -> 404
+FTP RETR missing.txt -> curl exit 78 (78 = 550 file not found)
+HTTP to 192.168.50.99 -> 000
+curl exit 28 (28 = timeout, host absent)
+== dhclient xid in log vs capture
+      1 xid=0x5dcb2fb2
+      2 xid=0xb22fcb5d
+      4 0xb22fcb5d

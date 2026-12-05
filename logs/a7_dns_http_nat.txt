@@ -1,0 +1,6 @@
+   60 192.168.50.50 → 10.0.2.3     DNS 71 Standard query 0x5a76 A example.com
+   61 192.168.50.50 → 10.0.2.3     DNS 71 Standard query 0x26b4 AAAA example.com
+   62     10.0.2.3 → 192.168.50.50 DNS 103 Standard query response 0x5a76 A example.com A 104.20.23.154 A 172.66.147.243
+   63     10.0.2.3 → 192.168.50.50 DNS 127 Standard query response 0x26b4 AAAA example.com AAAA 2606:4700:10::ac42:93f3 AAAA 2606:4700:10::6814:179a
+   67 192.168.50.50 → 104.20.23.154 HTTP 128 GET / HTTP/1.1 
+   69 104.20.23.154 → 192.168.50.50 HTTP 987 HTTP/1.1 200 OK  (text/html)

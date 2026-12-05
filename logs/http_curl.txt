@@ -1,0 +1,17 @@
+*   Trying 192.168.50.1:80...
+* Connected to 192.168.50.1 (192.168.50.1) port 80
+> GET / HTTP/1.1
+> Host: 192.168.50.1
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Server: SimpleHTTP/0.6 Python/3.12.3
+< Date: Sat, 05 Dec 2026 10:24:21 GMT
+< Content-type: text/html
+< Content-Length: 205
+< Last-Modified: Sat, 05 Dec 2026 10:20:30 GMT
+< 
+{ [205 bytes data]
+* Closing connection

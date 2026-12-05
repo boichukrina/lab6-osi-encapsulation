@@ -1,0 +1,28 @@
+*   Trying 192.168.50.1:21...
+* Connected to 192.168.50.1 (192.168.50.1) port 21
+< 220 (vsFTPd 3.0.5)
+> USER anonymous
+< 230 Login successful.
+> PWD
+< 257 "/" is the current directory
+* Entry path is '/'
+* Request has same path as previous transfer
+> EPSV
+* Connect data stream passively
+* ftp_perform ends with SECONDARY: 0
+< 229 Entering Extended Passive Mode (|||34846|)
+* Connecting to 192.168.50.1 (192.168.50.1) port 34846
+*   Trying 192.168.50.1:34846...
+* Connected to 192.168.50.1 (192.168.50.1) port 21
+> TYPE I
+< 200 Switching to Binary mode.
+> SIZE lab6.txt
+< 213 41
+> RETR lab6.txt
+< 150 Opening BINARY mode data connection for lab6.txt (41 bytes).
+* Maxdownload = -1
+* Getting file with size: 41
+{ [41 bytes data]
+* Remembering we are in dir ""
+< 226 Transfer complete.
+* Connection #0 to host 192.168.50.1 left intact

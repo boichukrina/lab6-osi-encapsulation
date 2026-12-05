@@ -1,0 +1,17 @@
+   30 192.168.50.1 → 192.168.50.50 FTP 86 Response: 220 (vsFTPd 3.0.5)
+   32 192.168.50.50 → 192.168.50.1 FTP 82 Request: USER anonymous
+   34 192.168.50.1 → 192.168.50.50 FTP 89 Response: 230 Login successful.
+   35 192.168.50.50 → 192.168.50.1 FTP 71 Request: PWD
+   36 192.168.50.1 → 192.168.50.50 FTP 100 Response: 257 "/" is the current directory
+   37 192.168.50.50 → 192.168.50.1 FTP 72 Request: EPSV
+   38 192.168.50.1 → 192.168.50.50 FTP 114 Response: 229 Entering Extended Passive Mode (|||34846|)
+   42 192.168.50.50 → 192.168.50.1 FTP 74 Request: TYPE I
+   43 192.168.50.1 → 192.168.50.50 FTP 97 Response: 200 Switching to Binary mode.
+   44 192.168.50.50 → 192.168.50.1 FTP 81 Request: SIZE lab6.txt
+   45 192.168.50.1 → 192.168.50.50 FTP 74 Response: 213 41
+   46 192.168.50.50 → 192.168.50.1 FTP 81 Request: RETR lab6.txt
+   47 192.168.50.1 → 192.168.50.50 FTP 132 Response: 150 Opening BINARY mode data connection for lab6.txt (41 bytes).
+   48 192.168.50.1 → 192.168.50.50 FTP-DATA 107 FTP Data: 41 bytes (EPASV) (TYPE I)
+   53 192.168.50.1 → 192.168.50.50 FTP 90 Response: 226 Transfer complete.
+   55 192.168.50.50 → 192.168.50.1 FTP 72 Request: QUIT
+   56 192.168.50.1 → 192.168.50.50 FTP 80 Response: 221 Goodbye.

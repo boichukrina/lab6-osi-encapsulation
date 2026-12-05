@@ -1,0 +1,1 @@
+192.168.50.1 dev eth0 lladdr de:9f:98:69:82:f3 REACHABLE 

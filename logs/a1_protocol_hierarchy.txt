@@ -1,0 +1,26 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:74 bytes:8097
+  ip                                     frames:72 bytes:8013
+    udp                                  frames:8 bytes:1740
+      dhcp                               frames:4 bytes:1368
+      dns                                frames:4 bytes:372
+    icmp                                 frames:8 bytes:784
+    tcp                                  frames:56 bytes:5489
+      http                               frames:4 bytes:1527
+        data-text-lines                  frames:2 bytes:1258
+          tcp.segments                   frames:1 bytes:271
+      ftp                                frames:16 bytes:1395
+        ftp.current-working-directory    frames:16 bytes:1395
+      ftp-data                           frames:1 bytes:107
+        ftp-data.setup-frame             frames:1 bytes:107
+          ftp-data.setup-method          frames:1 bytes:107
+            ftp-data.command             frames:1 bytes:107
+              ftp-data.command-frame     frames:1 bytes:107
+                ftp-data.current-working-directory frames:1 bytes:107
+                  data-text-lines        frames:1 bytes:107
+  arp                                    frames:2 bytes:84
+===================================================================
